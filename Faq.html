@@ -1,0 +1,566 @@
+<!DOCTYPE html>
+<html lang="en">
+
+<head>
+  <meta charset="utf-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1" />
+  <title>Bootstrap Accordion with Plus Minus Icon</title>
+  <link href="https://cdn.jsdelivr.net/npm/bootstrap@5.0.2/dist/css/bootstrap.min.css" rel="stylesheet" />
+  <link rel="stylesheet" href="css/faq.css"/>
+  <link rel="stylesheet" href="css/headerfooter.css"/>
+
+    <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/4.7.0/css/font-awesome.min.css">
+    <link rel="stylesheet" href="https://cdn.jsdelivr.net/npm/bootstrap-icons@1.10.3/font/bootstrap-icons.css">
+
+  <!-- Import Javascript -->
+  <script src="https://kit.fontawesome.com/62b96e2797.js" crossorigin="anonymous"></script>
+  <script src="https://ajax.googleapis.com/ajax/libs/jquery/2.1.1/jquery.min.js"></script>
+  <script src="https://cdn.jsdelivr.net/npm/bootstrap@5.0.2/dist/js/bootstrap.bundle.min.js"></script>
+  <script src="./js/dropdown.js"></script>
+  <style>
+    /* Custom style */
+    .accordion-button::after {
+      background-image: url("data:image/svg+xml,%3csvg viewBox='0 0 16 16' fill='%23333' xmlns='http://www.w3.org/2000/svg'%3e%3cpath fill-rule='evenodd' d='M8 0a1 1 0 0 1 1 1v6h6a1 1 0 1 1 0 2H9v6a1 1 0 1 1-2 0V9H1a1 1 0 0 1 0-2h6V1a1 1 0 0 1 1-1z' clip-rule='evenodd'/%3e%3c/svg%3e");
+      /* background-color: greenyellow; */
+      color: red;
+    }
+  </style>
+</head>
+
+<body style="background: white;">
+
+  <!-- Header1-->
+  
+  <header class="header1">
+    <div class="container">
+      <div class="row d-flex justify-content-center">
+  
+        <div class="col-lg-1 col-md-2 col-sm-2 col-2">
+          <div class="logo">
+            <img src="./images/logo.png" alt="logo">
+          </div>
+        </div>
+  
+        <div class="col-lg-2 col-md-4 col-sm-5 col-5">
+          <div class="category-select dropdown">
+            <button id="items" data-toggle="dropdown" onclick="changeCaret()">
+              Select Category
+              <span class="caret"></span>
+            </button>
+            <ul class="dropdown-menu" aria-labelledby="items">
+              <li><a onclick="itemsSet(this);" style="display:flex">Select Category</a></li>
+              <li><a onclick="itemsSet(this);" style="display:flex">Vegetables </a></li>
+              <li><a onclick="itemsSet(this);" style="display:flex">Fruits </a></li>
+              <li><a onclick="itemsSet(this);" style="display:flex">Salads </a></li>
+              <li><a onclick="itemsSet(this);" style="display:flex">Fish & Seafood </a></li>
+              <li><a onclick="itemsSet(this);" style="display:flex">Fresh Meat </a></li>
+              <li><a onclick="itemsSet(this);" style="display:flex">Health Product </a></li>
+              <li><a onclick="itemsSet(this);" style="display:flex">Butter & Eggs </a></li>
+            </ul>
+          </div>
+        </div>
+  
+        <div class="col-lg-3 col-md-4 col-sm-5 col-5">
+          <div class="search-form">
+            <form action="#">
+              <input type="text" name="search" placeholder="Search Products..." class="search">
+              <button type="submit" class="my-button">
+                <i class="bi bi-search" style="color:#4D4D4D"></i>
+              </button>
+            </form>
+          </div>
+        </div>
+  
+  
+        <div class="col-lg-1 col-md-1 col-sm-0 col-0">
+          <div class="whishlist">
+            <a href="whishlist.html">
+              <i class="bi bi-suit-heart"></i>
+              <div class="circle">2</div>
+            </a>
+          </div>
+        </div>
+  
+        <div class="col-lg-1 col-md-1 col-sm-0 col-0">
+          <div class="profile">
+            <a href="login.html">
+              <i class="bi bi-person"></i>
+            </a>
+          </div>
+        </div>
+        <div class="col-lg-2">
+          <div class="phone-no">
+            <i class="bi bi-telephone-inbound"></i>
+            <span>+977xxxxxxxxxxx</span>
+          </div>
+        </div>
+  
+        <div class="col-lg-2">
+          <div class="question-mark">
+            <i class="bi bi-question-circle"></i>
+            <span>Help & More</span>
+          </div>
+        </div>
+  
+      </div>
+    </div>
+  
+  </header>
+
+  <!-- Header2-->
+  
+  <section class="header2">
+  
+    <input type="checkbox" id="check">
+    <label for="check" class="menu">
+      <i class="fa fa-bars" style="color:black;font-size: 35px;" onclick="clicked()"></i>
+    </label>
+    <nav class="header-block">
+  
+      <ul class="no-list">
+        <li>
+          <a href="index.html">Home</a>
+        </li>
+        <li>
+          <a href="about.html">About Us</a>
+        </li>
+  
+        <li>
+          <a href="shop.html" class="active">Shop</a>
+        </li>
+      </ul>
+      <ul class="has-list">
+        <li>
+          <a href="#">
+            Page
+            <span class="arrow">></span>
+          </a>
+          <ul class="dropdown">
+            <a href="team.html">
+              <li>Team</li>
+            </a>
+            <a href="cart.html">
+              <li>Cart</li>
+            </a>
+            <a href="checkout.html">
+              <li>Checkout</li>
+            </a>
+            <a href="myaccount.html">
+              <li>My Account</li>
+            </a>
+            <a href="login.html">
+              <li>Login Account</li>
+            </a>
+            <a href="register.html">
+              <li>Register Account</li>
+            </a>
+            <a href="Faq.html">
+              <li>Faq</li>
+            </a>
+          </ul>
+        </li>
+      </ul>
+      <ul class="no-list">
+        <li>
+          <a href="blog.html">BLog</a>
+        </li>
+        <li>
+          <a href="#">Contact US</a>
+        </li>
+      </ul>
+  
+    </nav>
+  
+    <div class="box">
+  
+  
+  
+      <div class="whishlist">
+        <a href="whishlist.html">
+          <i class="bi bi-suit-heart"></i>
+          <div class="circle">2</div>
+        </a>
+      </div>
+  
+  
+  
+      <div class="profile">
+        <a href="login.html">
+          <i class="bi bi-person"></i>
+        </a>
+      </div>
+  
+  
+      <a data-bs-toggle="offcanvas" href="#offcanvas" role="button" aria-controls="offcanvasWithBothOptions"
+        class="basket">
+        <div class="basket-div">
+          <i class="bi bi-basket2"></i>
+          <div class="circle">5</div>
+        </div>
+      </a>
+    </div>
+  
+    <!--Offcanvas-->
+  
+    <div class="offcanvas offcanvas-end" tabindex="-1" id="offcanvas" aria-labelledby="offcanvasWithBothOptionsLabel"
+      data-bs-scroll="true">
+      <div class="offcanvas-header">
+        <div class="minicart-header">
+          <i class="bi bi-bag-fill"></i>
+          <span><b>3 Item</b></span>
+          <button type="button" class="close-button" data-bs-dismiss="offcanvas" aria-label="Close">&times;</button>
+        </div>
+      </div>
+      <div class="offcanvas-body">
+        <div class="minicart-products">
+          <div class="minicart-image">
+            <img src="./images/10.png" alt="" style="width:100%;">
+          </div>
+          <div class="minicart-detail">
+            <a class="details" href="#">Carrot</a>
+            <span class="price">Rs 99 * 5</span>
+            <button type="button" class="remove-item" aria-label="Close">&times;</button>
+          </div>
+        </div>
+        <div class="minicart-products">
+          <div class="minicart-image">
+            <img src="./images/11.png" alt="" style="width:100%;">
+          </div>
+          <div class="minicart-detail">
+            <a class="details" href="#">Turnip</a>
+            <span class="price">Rs 149 * 3</span>
+            <button type="button" class="remove-item" aria-label="Close">&times;</button>
+          </div>
+        </div>
+        <div class="minicart-products">
+          <div class="minicart-image">
+            <img src="./images/12.png" alt="" style="width:100%;">
+          </div>
+          <div class="minicart-detail">
+            <a class="details" href="#">Tomato</a>
+            <span class="price">Rs 99 * 10</span>
+            <button type="button" class="remove-item" aria-label="Close">&times;</button>
+          </div>
+        </div>
+        <div class="minicart-bottom">
+          <h6>Total:<span>Rs 1932</span></h6>
+          <div class="view-cart">
+            <a href="cart.html">View Cart</a>
+          </div>
+          <div class="proceed-checkout">
+            <a href="checkout.html">Proceed Checkout</a>
+          </div>
+        </div>
+  
+      </div>
+    </div>
+  
+  </section>
+ 
+<!-- Banner-->
+<section class="banner">
+  <h3>Faqs</h3>
+  <span>
+    <a href="#">HOME &nbsp;</a><i class="bi bi-chevron-double-right"></i> &nbsp; FAQs
+  </span>
+</section>
+
+
+  <div id="main">
+    <div class="text-center font-weight-bold" id="heading">
+      <h2 class="text-divider"><span>Frequently Asked Question?</span></h2>
+    </div>
+    <div class="accordion" id="myAccordion">
+      <div class="accordion-item">
+        <h2 class="accordion-header" id="headingOne">
+          <button type="button" class="accordion-button collapsed faq" data-bs-toggle="collapse"
+            data-bs-target="#collapseOne">
+            How to buy a product?
+          </button>
+        </h2>
+        <div id="collapseOne" class="accordion-collapse collapse" data-bs-parent="#myAccordion">
+          <div class="card-body">
+            <p>
+              Lorem ipsum dolor sit amet consectetur adipisicing elit. Rem
+              perspiciatis eius ab ex nobis corporis atque cumque a
+              reprehenderit, laborum porro beatae, magnam excepturi dicta quae
+              deserunt nulla temporibus! Quam.
+            </p>
+          </div>
+        </div>
+      </div>
+
+      <div class="accordion-item">
+        <h2 class="accordion-header" id="headingOne">
+          <button type="button" class="accordion-button collapsed faq" data-bs-toggle="collapse"
+            data-bs-target="#collapseTwo">
+            How Can i Make Refund From Website ?
+          </button>
+        </h2>
+        <div id="collapseTwo" class="accordion-collapse collapse" data-bs-parent="#myAccordion">
+          <div class="card-body">
+            <p>
+              Lorem ipsum dolor sit amet consectetur adipisicing elit. Rem
+              perspiciatis eius ab ex nobis corporis atque cumque a
+              reprehenderit, laborum porro beatae, magnam excepturi dicta quae
+              deserunt nulla temporibus! Quam.
+            </p>
+          </div>
+        </div>
+      </div>
+
+      <div class="accordion-item">
+        <h2 class="accordion-header" id="headingOne">
+          <button type="button" class="accordion-button collapsed faq" data-bs-toggle="collapse"
+            data-bs-target="#collapsethree">
+            I am A new user.How should I start?
+          </button>
+        </h2>
+        <div id="collapsethree" class="accordion-collapse collapse" data-bs-parent="#myAccordion">
+          <div class="card-body">
+            <p>
+              Lorem ipsum dolor sit amet consectetur adipisicing elit. Rem
+              perspiciatis eius ab ex nobis corporis atque cumque a
+              reprehenderit, laborum porro beatae, magnam excepturi dicta quae
+              deserunt nulla temporibus! Quam.
+            </p>
+          </div>
+        </div>
+      </div>
+
+      <div class="accordion-item">
+        <h2 class="accordion-header" id="headingOne">
+          <button type="button" class="accordion-button collapsed faq" data-bs-toggle="collapse"
+            data-bs-target="#collapsefour">
+            Return And refunds
+          </button>
+        </h2>
+        <div id="collapsefour" class="accordion-collapse collapse" data-bs-parent="#myAccordion">
+          <div class="card-body">
+            <p>
+              HTML stands for HyperText Markup Language. HTML is the standard
+              markup language for describing the structure of web pages.
+
+            </p>
+          </div>
+        </div>
+      </div>
+
+      <div class="accordion-item">
+        <h2 class="accordion-header" id="headingOne">
+          <button type="button" class="accordion-button collapsed faq" data-bs-toggle="collapse"
+            data-bs-target="#collapsefive">
+            Are My Details Secured?
+          </button>
+        </h2>
+        <div id="collapsefive" class="accordion-collapse collapse" data-bs-parent="#myAccordion">
+          <div class="card-body">
+            <p>
+              Lorem ipsum dolor sit amet consectetur adipisicing elit. Rem
+              perspiciatis eius ab ex nobis corporis atque cumque a
+              reprehenderit, laborum porro beatae, magnam excepturi dicta quae
+              deserunt nulla temporibus! Quam.
+
+
+            </p>
+          </div>
+        </div>
+      </div>
+
+<!-- Modal -->
+<div class="modal fade" id="exampleModal" tabindex="-1" aria-labelledby="exampleModalLabel" aria-hidden="true">
+  <div class="modal-dialog modal-xl modal-dialog-centered">
+    <div class="modal-content">
+      <embed style="width:100%; aspect-ratio: 16/9; object-fit: contain;"
+        src="https://www.youtube.com/embed/AlnHNi0hdO0">
+      </embed>
+    </div>
+  </div>
+</div>
+
+<!--Video-->
+<section class="Video">
+
+  <div class="items">
+
+    <a type="button" data-bs-toggle="modal" data-bs-target="#exampleModal" class="play">
+      <i class="fa fa-play" style="font-size: 30px; color: #679509 "></i> </i>
+    </a>
+    <h3>
+      We Are Focused On Delivering Best
+      Organic Food And User Experiences.
+    </h3>
+    <h4>
+      Nullam ipsum libero, vulputate non tristique ac, ultrices quis ipsum. Sed imperdiet diam
+      sollicitudin, molestie nisi in, commodo massa.
+    </h4>
+    <a class="shop" href="shop.html">
+      Shop Now
+    </a>
+  </div>
+</section>
+
+
+      <div class="shadow p-3 mb-5 bg-white rounded" style="margin-top: 100px; height: auto; background-color: #eee">
+        <h3>Still Need Help? Reach Out To Support 24/7:</h3>
+        <p>
+          Lorem ipsum dolor sit amet consectetur adipisicing elit. Qui in,
+          illo blanditiis quisquam quam asperiores veritatis, earum quibusdam
+          laudantium distinctio dolore placeat recusandae ratione maxime odit
+          delectus nobis doloribus quia Lorem ipsum dolor sit amet consectetur
+          adipisicing elit. Qui in, illo blanditiis
+        </p>
+        <h4>Where are Your Office Located?</h4>
+        <p>
+          Fusce vehicula accumsan tortor, nec rutrum ipsum pretium id. Fusce
+          mattis hendrerit lacus ac porta. Vivamus erat sem, dignissim nec
+          congue et, tempor et odio. Aliquam tincidunt, urna vitae
+          pellentesque dignissim, felis tortor malesuada nisl, sit amet
+          eleifend quam lectus eu leo. Cras luctus, arcu at suscipit
+          vulputate, magna urna feugiat nibh, aliquam pretium ex est a lectus.
+          Sed pellentesque vulputate turpis, nec vestibulum arcu. Vestibulum
+          neque diam, vestibulum interdum laoreet ac, dapibus eget enim.
+          Phasellus tristique tortor nulla, at congue elit lacinia sed.
+        <ul>
+          <li>What is the Cancelation Period?</li>
+          <li>Where i Need to Invest in Market?</li>
+          <li>What does Non-Exclusive Mean?</li>
+
+        </ul>
+
+
+        Mauris condimentum felis sed hendrerit egestas. Praesent ac augue
+        laoreet, ultrices tellus et, porta ante. Sed mi orci, luctus nec
+        urna et, placerat vehicula tortor. Donec ut gravida dolor.
+        Pellentesque et nulla vulputate, imperdiet leo quis, feugiat felis.
+        Vivamus consequat, nisl a porta blandit, nisi nisi ornare dolor, ut
+        volutpat velit felis vitae est. Praesent condimentum arcu id purus
+        fringilla malesuada. Orci varius natoque penatibus et magnis dis
+        parturient montes, nascetur ridiculus mus.
+        </p>
+        <h4>What is a Single Application?</h4>
+        <p>
+        <ul>
+          <li>What is the Cancelation Period?</li>
+          <li>Where i Need to Invest in Market?</li>
+          <li>What does Non-Exclusive Mean?</li>
+        </ul>
+
+
+        Ut fringilla tortor vel magna mollis, ac malesuada nibh tristique.
+        Donec eu porttitor velit, vitae porttitor quam. Curabitur molestie
+        lobortis egestas. Class aptent taciti sociosqu ad litora torquent
+        per conubia nostra, per inceptos himenaeos. Pellentesque fringilla
+        lorem non mi fermentum, a sagittis elit rhoncus. Donec in dui vel
+        urna vehicula finibus. Phasellus in blandit purus. Aenean et
+        lobortis mauris. Quisque vitae tincidunt risus. Donec quis sem nisi.
+        Nulla facilisi. Praesent eget euismod leo. Quisque a diam et leo
+        vulputate venenatis nec vitae nulla. Cras lobortis, lorem dapibus
+        imperdiet viverra, lacus lacus dignissim quam, et euismod mi eros
+        quis sem. Vivamus accumsan a nisi sit amet viverra.
+        </p>
+      </div>
+    </div>
+  </div>
+
+  <!--  Footer -->
+  
+  <footer class="mt-5">
+    <div class="newsletter">
+      <div class="newsletter-text">
+        <div class="mail-img">
+          <img src="images/mail.png" alt="">
+        </div>
+        <div class="mail-text">
+          <h2>Newsletter</h2>
+          <p>Subscribe here to get every single email</p>
+        </div>
+      </div>
+      <div class="mail-form">
+        <form>
+          <input class="email-input" type="email" placeholder="ENTER YOUR EMAIL ADDRESS">
+          <a href="#" class="image-link-1">Subscribe Now</a>
+        </form>
+      </div>
+    </div>
+    <div class="footer-links">
+      <div class="footer-link footer-link-1">
+        <div class="logo">
+          <img src="images/logo.png" alt="">
+        </div>
+        <div class="logo-text">
+          Lorem ipsum dolor sit amet consectetur
+          adipisicing elit. Est veniam, quasnde!
+        </div>
+        <div class="socials">
+          <a href="#"><i class="fab fa-facebook-f"></i></a>
+          <a href="#"><i class="fab fa-twitter"></i></a>
+          <a href="#"><i class="fab fa-instagram"></i></a>
+          <a href="#"><i class="fab fa-pinterest-p"></i></a>
+        </div>
+      </div>
+      <div class="footer-link">
+        <div class="footer-header">
+          <span>Product</span> Catalog
+        </div>
+        <div class="footer-content">
+          <div class="footer-content-link">
+            <a href="#">Vegetables</a>
+          </div>
+          <div class="footer-content-link">
+            <a href="#">Fish & Seafood</a>
+          </div>
+          <div class="footer-content-link">
+            <a href="#">Health Products</a>
+          </div>
+          <div class="footer-content-link">
+            <a href="#">Oil & Vinegars</a>
+          </div>
+          <div class="footer-content-link">
+            <a href="#">Butter & Eggs</a>
+          </div>
+        </div>
+      </div>
+      <div class="footer-link">
+        <div class="footer-header">
+          <span>Useful</span> Links
+        </div>
+        <div class="footer-content">
+          <div class="footer-content-link">
+            <a href="#">About Us</a>
+          </div>
+          <div class="footer-content-link">
+            <a href="#">Featured Products</a>
+          </div>
+          <div class="footer-content-link">
+            <a href="#">Terms & Conditions</a>
+          </div>
+          <div class="footer-content-link">
+            <a href="#">Contact Us</a>
+          </div>
+          <div class="footer-content-link">
+            <a href="#">Promotional Offers</a>
+          </div>
+        </div>
+      </div>
+      <div class="footer-link">
+        <div class="footer-header">
+          <span>Download</span> Apps
+        </div>
+        <div class="footer-content">
+          <div class="footer-text">
+            Lorem ipsum dolor sit amet consectetur, adipisicing elit.
+          </div>
+        </div>
+        <div class="footer-img">
+          <a href="#"><img src="images/google.png" alt=""></a>
+        </div>
+        <div class="footer-img">
+          <a href="#"><img src="images/apple.png" alt=""></a>
+        </div>
+      </div>
+    </div>
+  </footer>
+</body>
+
+</html>

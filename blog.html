@@ -1,0 +1,632 @@
+<!DOCTYPE html>
+<html lang="en">
+
+<head>
+    <title>BLOGS</title>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1">
+    <link rel="stylesheet" href="https://maxcdn.bootstrapcdn.com/bootstrap/4.0.0/css/bootstrap.min.css">
+
+    <link rel='stylesheet' href='https://cdnjs.cloudflare.com/ajax/libs/font-awesome/5.15.1/css/all.min.css'>
+    <link href="https://cdn.jsdelivr.net/npm/bootstrap@5.1.0/dist/css/bootstrap.min.css" rel="stylesheet"
+        integrity="sha384-KyZXEAg3QhqLMpG8r+8fhAXLRk2vvoC2f3B09zVXn8CA5QIVfZOJ3BCsw2P0p/We" crossorigin="anonymous">
+    <link href="css/owl.carousel.min.css" rel="stylesheet">
+    <link href="css/owl.theme.default.css" rel="stylesheet">
+    <link href="css/blog.css" rel="stylesheet">
+    <link href="css/headerfooter.css" rel="stylesheet">
+
+    <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/4.7.0/css/font-awesome.min.css">
+    <link rel="stylesheet" href="https://cdn.jsdelivr.net/npm/bootstrap-icons@1.10.3/font/bootstrap-icons.css">
+    <link rel="stylesheet" href="https://maxcdn.bootstrapcdn.com/bootstrap/3.3.5/css/bootstrap.min.css">
+    <link href="https://cdn.jsdelivr.net/npm/bootstrap@5.0.2/dist/css/bootstrap.min.css" rel="stylesheet">
+
+    <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/OwlCarousel2/2.3.4/assets/owl.carousel.min.css"
+        integrity="sha512-tS3S5qG0BlhnQROyJXvNjeEM4UpMXHrQfTGmbQ1gKmelCxlSEBUaxhRBj/EFTzpbP4RVSrpEikbmdJobCvhE3g=="
+        crossorigin="anonymous" referrerpolicy="no-referrer" />
+    <link rel="stylesheet"
+        href="https://cdnjs.cloudflare.com/ajax/libs/OwlCarousel2/2.3.4/assets/owl.theme.default.min.css"
+        integrity="sha512-sMXtMNL1zRzolHYKEujM2AqCLUR9F2C4/05cdbxjjLSRvMQIciEPCQZo++nk7go3BtSuK9kfa/s+a4f4i5pLkw=="
+        crossorigin="anonymous" referrerpolicy="no-referrer" />
+    <!-- Fonts -->
+    <link href="https://fonts.googleapis.com/css2?family=Jost:wght@700&display=swap" rel="stylesheet">
+    <link href="https://fonts.googleapis.com/css2?family=Jost:wght@600&display=swap" rel="stylesheet">
+    <link href="https://fonts.googleapis.com/css2?family=Jost:wght@500&display=swap" rel="stylesheet">
+    <link href="https://fonts.googleapis.com/css2?family=Jost:wght@400&display=swap" rel="stylesheet">
+    <link href="https://fonts.googleapis.com/css2?family=Jost:wght@300&display=swap" rel="stylesheet">
+    <link href="https://fonts.googleapis.com/css2?family=Poppins:wght@700&display=swap" rel="stylesheet">
+    <link href="https://fonts.googleapis.com/css2?family=Poppins:wght@600&display=swap" rel="stylesheet">
+    <link href="https://fonts.googleapis.com/css2?family=Poppins:wght@500&display=swap" rel="stylesheet">
+    <link href="https://fonts.googleapis.com/css2?family=Poppins:wght@400&display=swap" rel="stylesheet">
+    <link href="https://fonts.googleapis.com/css2?family=Poppins:wght@300&display=swap" rel="stylesheet">
+    <!-- Import Javascript  -->
+    <script src="https://ajax.googleapis.com/ajax/libs/jquery/2.1.1/jquery.min.js"></script>
+    <script src="https://maxcdn.bootstrapcdn.com/bootstrap/3.3.5/js/bootstrap.min.js"></script>
+    <script src="./js/dropdown.js"></script>
+
+
+</head>
+<bod style="background:#f5f5f5;">
+
+    <header class="header1">
+        <div class="container">
+            <div class="row d-flex justify-content-center">
+
+                <div class="col-lg-1 col-md-2 col-sm-2 col-2">
+                    <div class="logo">
+                        <img src="./images/logo.png" alt="logo">
+                    </div>
+                </div>
+
+                <div class="col-lg-2 col-md-4 col-sm-5 col-5">
+                    <div class="category-select dropdown">
+                        <button id="items" data-toggle="dropdown" onclick="changeCaret()">
+                            Select Category
+                            <span class="caret"></span>
+                        </button>
+                        <ul class="dropdown-menu" aria-labelledby="items">
+                            <li><a onclick="itemsSet(this);" style="display:flex">Select Category</a></li>
+                            <li><a onclick="itemsSet(this);" style="display:flex">Vegetables </a></li>
+                            <li><a onclick="itemsSet(this);" style="display:flex">Fruits </a></li>
+                            <li><a onclick="itemsSet(this);" style="display:flex">Salads </a></li>
+                            <li><a onclick="itemsSet(this);" style="display:flex">Fish & Seafood </a></li>
+                            <li><a onclick="itemsSet(this);" style="display:flex">Fresh Meat </a></li>
+                            <li><a onclick="itemsSet(this);" style="display:flex">Health Product </a></li>
+                            <li><a onclick="itemsSet(this);" style="display:flex">Butter & Eggs </a></li>
+                        </ul>
+                    </div>
+                </div>
+
+                <div class="col-lg-3 col-md-4 col-sm-5 col-5">
+                    <div class="search-form">
+                        <form action="#">
+                            <input type="text" name="search" placeholder="Search Products..." class="search">
+                            <button type="submit" class="my-button">
+                                <i class="bi bi-search" style="color:#4D4D4D"></i>
+                            </button>
+                        </form>
+                    </div>
+                </div>
+
+
+                <div class="col-lg-1 col-md-1 col-sm-0 col-0">
+                    <div class="whishlist">
+                        <a href="whishlist.html">
+                            <i class="bi bi-suit-heart"></i>
+                            <div class="circle">2</div>
+                        </a>
+                    </div>
+                </div>
+
+                <div class="col-lg-1 col-md-1 col-sm-0 col-0">
+                    <div class="profile">
+                        <a href="login.html">
+                            <i class="bi bi-person"></i>
+                        </a>
+                    </div>
+                </div>
+                <div class="col-lg-2">
+                    <div class="phone-no">
+                        <i class="bi bi-telephone-inbound"></i>
+                        <span>+977xxxxxxxxxxx</span>
+                    </div>
+                </div>
+
+                <div class="col-lg-2">
+                    <div class="question-mark">
+                        <i class="bi bi-question-circle"></i>
+                        <span>Help & More</span>
+                    </div>
+                </div>
+
+            </div>
+        </div>
+
+    </header>
+
+    <!-- Header2-->
+
+    <section class="header2">
+
+        <input type="checkbox" id="check">
+        <label for="check" class="menu">
+            <i class="fa fa-bars" style="color:black;font-size: 35px;" onclick="clicked()"></i>
+        </label>
+        <nav class="header-block">
+
+            <ul class="no-list">
+                <li>
+                    <a href="index.html">Home</a>
+                </li>
+                <li>
+                    <a href="about.html" class="active">About Us</a>
+                </li>
+
+                <li>
+                    <a href="shop.html">Shop</a>
+                </li>
+            </ul>
+            <ul class="has-list">
+                <li>
+                    <a href="#">
+                        Page
+                        <span class="arrow">></span>
+                    </a>
+                    <ul class="dropdown">
+                        <a href="#">
+                            <li>Team</li>
+                        </a>
+                        <a href="cart.html">
+                            <li>Cart</li>
+                        </a>
+                        <a href="checkout.html">
+                            <li>Checkout</li>
+                        </a>
+                        <a href="myaccount.html">
+                            <li>My Account</li>
+                        </a>
+                        <a href="login.html">
+                            <li>Login Account</li>
+                        </a>
+                        <a href="register.html">
+                            <li>Register Account</li>
+                        </a>
+                        <a href="Faq.html">
+                            <li>Faq</li>
+                        </a>
+                    </ul>
+                </li>
+            </ul>
+            <ul class="no-list">
+                <li>
+                    <a href="blog.html">BLog</a>
+                </li>
+                <li>
+                    <a href="#">Contact US</a>
+                </li>
+            </ul>
+
+        </nav>
+
+        <div class="box">
+
+
+
+            <div class="whishlist">
+                <a href="whishlist.html">
+                    <i class="bi bi-suit-heart"></i>
+                    <div class="circle">2</div>
+                </a>
+            </div>
+
+
+
+            <div class="profile">
+                <a href="login.html">
+                    <i class="bi bi-person"></i>
+                </a>
+            </div>
+
+
+            <a data-bs-toggle="offcanvas" href="#offcanvas" role="button" aria-controls="offcanvasWithBothOptions"
+                class="basket">
+                <div class="basket-div">
+                    <i class="bi bi-basket2"></i>
+                    <div class="circle">5</div>
+                </div>
+            </a>
+        </div>
+
+
+
+
+
+
+        <!--Offcanvas-->
+
+        <div class="offcanvas offcanvas-end" tabindex="-1" id="offcanvas"
+            aria-labelledby="offcanvasWithBothOptionsLabel" data-bs-scroll="true">
+            <div class="offcanvas-header">
+                <div class="minicart-header">
+                    <i class="bi bi-bag-fill"></i>
+                    <span><b>3 Item</b></span>
+                    <button type="button" class="close-button" data-bs-dismiss="offcanvas"
+                        aria-label="Close">&times;</button>
+                </div>
+            </div>
+            <div class="offcanvas-body">
+                <div class="minicart-products">
+                    <div class="minicart-image">
+                        <img src="./images/10.png" alt="" style="width:100%;">
+                    </div>
+                    <div class="minicart-detail">
+                        <a class="details" href="#">Carrot</a>
+                        <span class="price">Rs 99 * 5</span>
+                        <button type="button" class="remove-item" aria-label="Close">&times;</button>
+                    </div>
+                </div>
+                <div class="minicart-products">
+                    <div class="minicart-image">
+                        <img src="./images/11.png" alt="" style="width:100%;">
+                    </div>
+                    <div class="minicart-detail">
+                        <a class="details" href="#">Turnip</a>
+                        <span class="price">Rs 149 * 3</span>
+                        <button type="button" class="remove-item" aria-label="Close">&times;</button>
+                    </div>
+                </div>
+                <div class="minicart-products">
+                    <div class="minicart-image">
+                        <img src="./images/12.png" alt="" style="width:100%;">
+                    </div>
+                    <div class="minicart-detail">
+                        <a class="details" href="#">Tomato</a>
+                        <span class="price">Rs 99 * 10</span>
+                        <button type="button" class="remove-item" aria-label="Close">&times;</button>
+                    </div>
+                </div>
+                <div class="minicart-bottom">
+                    <h6>Total:<span>Rs 1932</span></h6>
+                    <div class="view-cart">
+                        <a href="#">View Cart</a>
+                    </div>
+                    <div class="proceed-checkout">
+                        <a href="#">Proceed Checkout</a>
+                    </div>
+                </div>
+
+            </div>
+        </div>
+
+    </section>
+
+    <!-- Banner-->
+    <section class="banner">
+        <h3>BLOGS</h3>
+        <span>
+            <a href="#">HOME &nbsp;</a><i class="bi bi-chevron-double-right"></i> &nbsp; BLOGS
+        </span>
+    </section>
+
+    <!-- Start Blog Area -->
+    <section class="pt-70 pb-40">
+        <div class="container">
+            <!-- Section headding
+        <div class="row">
+            <div class="col-lg-16">
+                <div class="section-headding text-center  mb-50">
+                    <h2><span>BLOGS</span></h2>
+                </div>
+            </div>
+        </div> -->
+            <section class="section-padding" style="margin-top: 50px;">
+                <div class="container">
+                    <div class="row">
+                        <div class="col-lg-12">
+                            <div class="row">
+                                <!-- Single -->
+                                <div class="col-12 mb-30">
+                                    <div class="blog-item-2">
+                                        <div class="thumbnail">
+                                            <a href="single.html">
+                                                <img src="images/99.jpg" alt="blog">
+                                            </a>
+                                        </div>
+                                        <div class="content">
+                                            <div class="cate">
+                                                <a href="#">Business</a>
+                                            </div>
+                                            <h2 class="title"><a href="single.html">Lorem ipsum dolor sit amet, consecte
+                                                    cing elit, sed do eiusmod tempor.</a></h2>
+                                            <div class="meta mb-20">
+                                                <span><i class="far fa-eye"></i> 3k Views</span>
+                                                <span><i class="far fa-comments"></i>20 Comments</span>
+                                                <span><i class="far fa-calendar-alt"></i> 8 July 2023</span>
+                                            </div>
+                                            <p>Lorem ipsum dolor sit amet, consectetur adipisicing elit, sed do eiusmod
+                                                tempor incididunt ut labore et dolore magna aliqua. Ut enim ad minim
+                                                veniam, quis nostrud exercitation ullamco laboris nisi ut aliquip ex ea
+                                                commodo consequat. Duis aute irure dolor in reprehenderit in voluptate
+                                                velit esse cillum dolore</p>
+                                            <div class="btm-meta">
+                                                <div class="auth">
+                                                    <a href="#">
+                                                        <img src="images/Meessii.jpg" alt="auth">
+                                                        <span>By: By : Seller</span>
+                                                    </a>
+                                                </div>
+                                                <div class="read-more">
+                                                    <a href="single.html">Read More</a>
+                                                </div>
+                                            </div>
+                                        </div>
+                                    </div>
+                                </div>
+                                <!-- Single -->
+                                <div class="col-12 mb-30">
+                                    <div class="blog-item-2">
+                                        <div class="thumbnail">
+                                            <a href="single.html">
+                                                <img src="images/99.jpg" alt="blog">
+                                            </a>
+                                        </div>
+                                        <div class="content">
+                                            <div class="cate">
+                                                <a href="#">Business</a>
+                                            </div>
+                                            <h2 class="title"><a href="single.html">Lorem ipsum dolor sit amet, consecte
+                                                    cing elit, sed do eiusmod tempor.</a></h2>
+                                            <div class="meta mb-20">
+                                                <span><i class="far fa-eye"></i> 3k Views</span>
+                                                <span><i class="far fa-comments"></i>20 Comments</span>
+                                                <span><i class="far fa-calendar-alt"></i> 8 July 2023</span>
+                                            </div>
+                                            <p>Lorem ipsum dolor sit amet, consectetur adipisicing elit, sed do eiusmod
+                                                tempor incididunt ut labore et dolore magna aliqua. Ut enim ad minim
+                                                veniam, quis nostrud exercitation ullamco laboris nisi ut aliquip ex ea
+                                                commodo consequat. Duis aute irure dolor in reprehenderit in voluptate
+                                                velit esse cillum dolore</p>
+                                            <div class="btm-meta">
+                                                <div class="auth">
+                                                    <a href="#">
+                                                        <img src="images/Meessii.jpg" alt="auth">
+                                                        <span>By: By : SellerSeller</span>
+                                                    </a>
+                                                </div>
+                                                <div class="read-more">
+                                                    <a href="single.html">Read More</a>
+                                                </div>
+                                            </div>
+                                        </div>
+                                    </div>
+                                </div>
+                                <!-- Single -->
+                                <div class="col-12 mb-30">
+                                    <div class="blog-item-2">
+                                        <div class="thumbnail">
+                                            <a href="single.html">
+                                                <img src="images/99.jpg" alt="blog">
+                                            </a>
+                                        </div>
+                                        <div class="content">
+                                            <div class="cate">
+                                                <a href="#">Business</a>
+                                            </div>
+                                            <h2 class="title"><a href="single.html">Lorem ipsum dolor sit amet, consecte
+                                                    cing elit, sed do eiusmod tempor.</a></h2>
+                                            <div class="meta mb-20">
+                                                <span><i class="far fa-eye"></i> 3k Views</span>
+                                                <span><i class="far fa-comments"></i>20 Comments</span>
+                                                <span><i class="far fa-calendar-alt"></i> 8 July 2023</span>
+                                            </div>
+                                            <p>Lorem ipsum dolor sit amet, consectetur adipisicing elit, sed do eiusmod
+                                                tempor incididunt ut labore et dolore magna aliqua. Ut enim ad minim
+                                                veniam, quis nostrud exercitation ullamco laboris nisi ut aliquip ex ea
+                                                commodo consequat. Duis aute irure dolor in reprehenderit in voluptate
+                                                velit esse cillum dolore</p>
+                                            <div class="btm-meta">
+                                                <div class="auth">
+                                                    <a href="#">
+                                                        <img src="images/Meessii.jpg" alt="auth">
+                                                        <span>By: By : Seller</span>
+                                                    </a>
+                                                </div>
+                                                <div class="read-more">
+                                                    <a href="single.html">Read More</a>
+                                                </div>
+                                            </div>
+                                        </div>
+                                    </div>
+                                </div>
+                                <!-- Single -->
+                                <div class="col-12 mb-30">
+                                    <div class="blog-item-2">
+                                        <div class="thumbnail">
+                                            <a href="single.html">
+                                                <img src="images/99.jpg" alt="blog">
+                                            </a>
+                                        </div>
+                                        <div class="content">
+                                            <div class="cate">
+                                                <a href="#">Business</a>
+                                            </div>
+                                            <h2 class="title"><a href="single.html">Lorem ipsum dolor sit amet, consecte
+                                                    cing elit, sed do eiusmod tempor.</a></h2>
+                                            <div class="meta mb-20">
+                                                <span><i class="far fa-eye"></i> 3k Views</span>
+                                                <span><i class="far fa-comments"></i>20 Comments</span>
+                                                <span><i class="far fa-calendar-alt"></i> 8 July 2023</span>
+                                            </div>
+                                            <p>Lorem ipsum dolor sit amet, consectetur adipisicing elit, sed do eiusmod
+                                                tempor incididunt ut labore et dolore magna aliqua. Ut enim ad minim
+                                                veniam, quis nostrud exercitation ullamco laboris nisi ut aliquip ex ea
+                                                commodo consequat. Duis aute irure dolor in reprehenderit in voluptate
+                                                velit esse cillum dolore</p>
+                                            <div class="btm-meta">
+                                                <div class="auth">
+                                                    <a href="#">
+                                                        <img src="images/Meessii.jpg" alt="auth">
+                                                        <span>By: By : Seller</span>
+                                                    </a>
+                                                </div>
+                                                <div class="read-more">
+                                                    <a href="single.html">Read More</a>
+                                                </div>
+                                            </div>
+                                        </div>
+                                    </div>
+                                </div>
+                                <!-- Single -->
+                                <div class="col-12 mb-30">
+                                    <div class="blog-item-2">
+                                        <div class="thumbnail">
+                                            <a href="single.html">
+                                                <img src="images/99.jpg" alt="blog">
+                                            </a>
+                                        </div>
+                                        <div class="content">
+                                            <div class="cate">
+                                                <a href="#">Business</a>
+                                            </div>
+                                            <h2 class="title"><a href="single.html">Lorem ipsum dolor sit amet, consecte
+                                                    cing elit, sed do eiusmod tempor.</a></h2>
+                                            <div class="meta mb-20">
+                                                <span><i class="far fa-eye"></i> 3k Views</span>
+                                                <span><i class="far fa-comments"></i>20 Comments</span>
+                                                <span><i class="far fa-calendar-alt"></i> 8 July 2023</span>
+                                            </div>
+                                            <p>Lorem ipsum dolor sit amet, consectetur adipisicing elit, sed do eiusmod
+                                                tempor incididunt ut labore et dolore magna aliqua. Ut enim ad minim
+                                                veniam, quis nostrud exercitation ullamco laboris nisi ut aliquip ex ea
+                                                commodo consequat. Duis aute irure dolor in reprehenderit in voluptate
+                                                velit esse cillum dolore</p>
+                                            <div class="btm-meta">
+                                                <div class="auth">
+                                                    <a href="#">
+                                                        <img src="images/Meessii.jpg" alt="auth">
+                                                        <span>By: By : Seller</span>
+                                                    </a>
+                                                </div>
+                                                <div class="read-more">
+                                                    <a href="single.html">Read More</a>
+                                                </div>
+                                            </div>
+                                        </div>
+                                    </div>
+                                </div>
+                            </div>
+                            <!-- Pagination -->
+                            <!-- <div class="row mt-15 mb-30">
+                    <div class="col-12 text-center">
+                        <div class="fr-pagination">
+                            <ul>
+                                <li><a href="#"><i class="fas fa-angle-left"></i></a></li>
+                                <li><a href="#">1</a></li>
+                                <li><span>2</span></li>
+                                <li><a href="#">3</a></li>
+                                <li><a href="#">4</a></li>
+                                <li><a href="#"><i class="fas fa-angle-right"></i></a></li>
+                            </ul>
+                        </div>
+                    </div>
+                </div>
+            </div> -->
+                            <div class="col-lg-12">
+                                <div class="page-no">
+                                    <a href>&#60;</a>
+                                    <a href>1</a>
+                                    <a href>2</a>
+                                    <a href>3</a>
+                                    <a href>4</a>
+                                    <a href>&#62;</a>
+                                </div>
+
+                            </div>
+                        </div>
+                    </div>
+                </div>
+            </section>
+        </div>
+    </section>
+
+    <!--  Footer -->
+
+    <footer class="mt-5">
+        <div class="newsletter">
+            <div class="newsletter-text">
+                <div class="mail-img">
+                    <img src="images/mail.png" alt="">
+                </div>
+                <div class="mail-text">
+                    <h2>Newsletter</h2>
+                    <p>Subscribe here to get every single email</p>
+                </div>
+            </div>
+            <div class="mail-form">
+                <form>
+                    <input class="email-input" type="email" placeholder="ENTER YOUR EMAIL ADDRESS">
+                    <a href="#" class="image-link-1">Subscribe Now</a>
+                </form>
+            </div>
+        </div>
+        <div class="footer-links">
+            <div class="footer-link footer-link-1">
+                <div class="logo">
+                    <img src="images/logo.png" alt="">
+                </div>
+                <div class="logo-text">
+                    Lorem ipsum dolor sit amet consectetur
+                    adipisicing elit. Est veniam, quasnde!
+                </div>
+                <div class="socials">
+                    <a href="#"><i class="fab fa-facebook-f"></i></a>
+                    <a href="#"><i class="fab fa-twitter"></i></a>
+                    <a href="#"><i class="fab fa-instagram"></i></a>
+                    <a href="#"><i class="fab fa-pinterest-p"></i></a>
+                </div>
+            </div>
+            <div class="footer-link">
+                <div class="footer-header">
+                    <span>Product</span> Catalog
+                </div>
+                <div class="footer-content">
+                    <div class="footer-content-link">
+                        <a href="#">Vegetables</a>
+                    </div>
+                    <div class="footer-content-link">
+                        <a href="#">Fish & Seafood</a>
+                    </div>
+                    <div class="footer-content-link">
+                        <a href="#">Health Products</a>
+                    </div>
+                    <div class="footer-content-link">
+                        <a href="#">Oil & Vinegars</a>
+                    </div>
+                    <div class="footer-content-link">
+                        <a href="#">Butter & Eggs</a>
+                    </div>
+                </div>
+            </div>
+            <div class="footer-link">
+                <div class="footer-header">
+                    <span>Useful</span> Links
+                </div>
+                <div class="footer-content">
+                    <div class="footer-content-link">
+                        <a href="#">About Us</a>
+                    </div>
+                    <div class="footer-content-link">
+                        <a href="#">Featured Products</a>
+                    </div>
+                    <div class="footer-content-link">
+                        <a href="#">Terms & Conditions</a>
+                    </div>
+                    <div class="footer-content-link">
+                        <a href="#">Contact Us</a>
+                    </div>
+                    <div class="footer-content-link">
+                        <a href="#">Promotional Offers</a>
+                    </div>
+                </div>
+            </div>
+            <div class="footer-link">
+                <div class="footer-header">
+                    <span>Download</span> Apps
+                </div>
+                <div class="footer-content">
+                    <div class="footer-text">
+                        Lorem ipsum dolor sit amet consectetur, adipisicing elit.
+                    </div>
+                </div>
+                <div class="footer-img">
+                    <a href="#"><img src="images/google.png" alt=""></a>
+                </div>
+                <div class="footer-img">
+                    <a href="#"><img src="images/apple.png" alt=""></a>
+                </div>
+            </div>
+        </div>
+    </footer>
+
+    </body>
+
+</html>
